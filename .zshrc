@@ -53,3 +53,6 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 
 # opencode
 export PATH=/Users/aakku/.opencode/bin:$PATH
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
